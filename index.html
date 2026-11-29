@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BMTech Informática | Suporte técnico remoto, TI para pequenas empresas e reparo de notebooks</title>
 <meta name="description" content="Suporte técnico em informática onde você estiver: atendimento remoto para usuários, escritórios e pequenas empresas, manutenção de notebooks e desktops, reparo de placas e consultoria em TI.">
-<meta name="theme-color" content="#2b2d31">
+<meta name="theme-color" content="#0B0C0E">
 <link rel="canonical" href="https://bmtech.vercel.app/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
@@ -21,6 +21,11 @@
 <meta property="og:image:alt" content="BMTech Informática">
 <meta name="twitter:card" content="summary_large_image">
 
+<script>
+(function(){var d=document.documentElement,t='dark';try{t=localStorage.getItem('bmtech-theme')||'dark'}catch(e){}
+d.setAttribute('data-theme',t==='light'?'light':'dark');d.classList.add('js');
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='light'?'#ffffff':'#0B0C0E';})();
+</script>
 <link rel="stylesheet" href="assets/styles.css">
 
 <script type="application/ld+json">
@@ -67,6 +72,10 @@
     </nav>
     <div class="header__actions">
       <a class="btn btn--primary btn--sm header__cta" href="https://wa.me/5567996839172?text=Ol%C3%A1%2C%20Baltazar!%20Vim%20pelo%20site%20da%20BMTech%20e%20preciso%20de%20suporte."><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6a12 12 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.5zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.9 9.9 0 1 1 8.3 4.6zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>Falar no WhatsApp</a>
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="Alternar para modo claro">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
       <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -85,6 +94,11 @@
   <div id="conteudo"></div>
 
   <section class="hero" aria-labelledby="titulo-hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__grids"><span class="hero__grid"></span><span class="hero__grid hero__grid--lit"></span></div>
+      <span class="hero__beam"></span>
+      <span class="hero__cursor"></span>
+    </div>
     <div class="container">
       <p class="eyebrow">Tecnologia &bull; Pessoas &bull; Soluções</p>
       <h1 id="titulo-hero">Suporte técnico em informática, onde você estiver.</h1>
@@ -112,7 +126,7 @@
         <article class="card">
           <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM2 20h20M9 16v4M15 16v4"/></svg></div>
           <h3>Suporte ao usuário</h3>
-          <p>Atendimento ágil e personalizado, avulso ou em plano mensal, para resolver o seu dia a dia com o computador.</p>
+          <p>Demandas do dia a dia com o computador atendidas de forma remota ou, quando aplicável, presencial, em formato avulso ou plano mensal.</p>
           <ul><li>Lentidão, erros e travamentos</li><li>Configuração de e-mail, rede e contas</li><li>Segurança, backup e orientação</li></ul>
         </article>
         <article class="card">
@@ -142,9 +156,10 @@
       <p class="eyebrow">Suporte remoto</p>
       <h2 id="titulo-remoto">Atendimento remoto, onde você estiver</h2>
       <p class="lead">O suporte remoto funciona de onde você estiver: basta uma conexão com a internet. Você acompanha tudo na sua tela e resolve sem sair do lugar. Atendimento presencial quando aplicável, sob consulta.</p>
-      <div class="grid grid--2">
+      <div class="grid grid--3">
         <article class="card"><h3>Suporte multiplataforma</h3><p>Windows e macOS, com orientação em linguagem simples e sem jargão técnico.</p></article>
         <article class="card"><h3>Avulso ou mensal</h3><p>Chame quando precisar ou mantenha um acompanhamento mensal, para usuários, escritórios e pequenas empresas.</p></article>
+        <article class="card"><h3>O que o acesso remoto cobre</h3><p>Rotinas do dia a dia resolvidas direto na sua tela, sem deslocamento.</p><ul><li>Resolução de problemas e correção de erros de programas</li><li>Esclarecimento de dúvidas de uso</li><li>Instalação e configuração de softwares</li><li>Ajustes de sistema, e-mail e rede, entre outras rotinas aplicáveis</li></ul></article>
       </div>
     </div>
   </section>
@@ -155,8 +170,8 @@
       <h2 id="titulo-passos">Três passos, sem complicação</h2>
       <div class="grid grid--3 steps">
         <div class="card step"><h3>Contato</h3><p>Chame pelo WhatsApp e conte o que está acontecendo.</p></div>
-        <div class="card step"><h3>Diagnóstico</h3><p>Avalio o problema e passo o orçamento antes de começar.</p></div>
-        <div class="card step"><h3>Solução e acompanhamento</h3><p>Resolvo por acesso remoto ou combinamos o reparo do equipamento. Depois da entrega, acompanho para garantir que tudo siga estável.</p></div>
+        <div class="card step"><h3>Diagnóstico</h3><p>Diagnóstico do problema e orçamento apresentado antes de começar.</p></div>
+        <div class="card step"><h3>Solução e acompanhamento</h3><p>Solução por acesso remoto ou reparo combinado do equipamento. Depois da entrega, há acompanhamento para garantir que tudo siga estável.</p></div>
       </div>
     </div>
   </section>
@@ -165,7 +180,7 @@
     <div class="container">
       <p class="eyebrow">Recomendações BMTech</p>
       <h2 id="titulo-reco">Equipamentos e acessórios recomendados</h2>
-      <p class="lead">Seleções de produtos que indico no Mercado Livre e na Amazon, escolhidos pela relação entre qualidade e preço.</p>
+      <p class="lead">Seleções de produtos recomendados no Mercado Livre e na Amazon, escolhidos pela relação entre qualidade e preço.</p>
       <div class="grid grid--2">
         <article class="card reco">
           <div><p class="tag">Lista de recomendações</p><h3>Mercado Livre</h3><p>Acessórios, componentes e periféricos selecionados.</p></div>
